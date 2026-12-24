@@ -1,0 +1,35 @@
+name: Feature request
+description: Something you would like a ChartPad visual to do.
+title: "[Request] "
+labels: ["enhancement"]
+body:
+  - type: dropdown
+    id: visual
+    attributes:
+      label: Visual
+      options:
+        - Gantt Chart
+        - 3D Globe
+        - Org Chart
+        - Pro Filter
+        - Bump Chart
+        - Parliament Chart
+        - Marginal Abatement Cost Curve
+        - Calendar
+        - Radial Network
+        - Several visuals / general
+        - A new visual
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What would you like to do?
+      description: What you are trying to show, with what kind of data, and why it matters. Issues are public, so please leave out confidential data.
+    validations:
+      required: true
+  - type: textarea
+    id: now
+    attributes:
+      label: How do you do it today?
+      description: Any workaround, DAX or other visual you use now.

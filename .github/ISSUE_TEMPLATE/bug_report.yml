@@ -1,0 +1,60 @@
+name: Bug report
+description: A ChartPad visual doesn't work as described.
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting this. Issues are public: please don't include confidential data, a license key (`PBI-…`) or a Paddle transaction ID, and check your screenshots for them.
+  - type: dropdown
+    id: visual
+    attributes:
+      label: Visual
+      options:
+        - Gantt Chart
+        - 3D Globe
+        - Org Chart
+        - Pro Filter
+        - Bump Chart
+        - Parliament Chart
+        - Marginal Abatement Cost Curve
+        - Calendar
+        - Radial Network
+        - Several visuals / general
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Visual version
+      description: Right-click the visual and select About.
+      placeholder: 1.8.1.1
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where does it happen?
+      multiple: true
+      options:
+        - Power BI Desktop
+        - Power BI Service (browser)
+        - Power BI mobile
+        - PDF / PowerPoint export or email subscription
+        - Power BI Report Server
+        - Power BI Embedded
+        - Publish to web or SharePoint
+        - National / sovereign cloud
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happens?
+      description: The steps to reproduce it, what you expected and what you see instead. A screenshot helps.
+    validations:
+      required: true
+  - type: textarea
+    id: data
+    attributes:
+      label: Data shape
+      description: Which fields are assigned where, roughly how many rows, and three or four made-up sample rows.

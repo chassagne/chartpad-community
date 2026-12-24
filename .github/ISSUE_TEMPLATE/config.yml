@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Question or how-to
+    url: https://github.com/chassagne/chartpad-community/discussions
+    about: Ask in Discussions, where the answer helps the next person too.
+  - name: Documentation and troubleshooting
+    url: https://docs.chartpad.io/
+    about: Setup guides, field references and fixes for common problems.
+  - name: Licensing help
+    url: https://docs.chartpad.io/licensing/
+    about: How to buy, assign and troubleshoot licenses. For orders or anything confidential, email hello@chartpad.io.
